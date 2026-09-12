@@ -1,0 +1,38 @@
+.gitignore
+  h_1d8a7f1e671f32 1-4
+LICENSE
+  h_1d8a7f1e671f32 1-20
+README.md
+  h_1d8a7f1e671f32 1-115
+docs/AGENTIC_FINANCE.md
+  h_1d8a7f1e671f32 1-187
+docs/ARCHITECTURE.md
+  h_1d8a7f1e671f32 1-174
+docs/AUDIT.md
+  h_1d8a7f1e671f32 1-51
+docs/DEMO.md
+  h_1d8a7f1e671f32 1-105
+docs/POLICY_AND_APPROVAL.md
+  h_1d8a7f1e671f32 1-61
+docs/ai-governance.md
+  h_1d8a7f1e671f32 1-15
+docs/control-architecture.md
+  h_1d8a7f1e671f32 1-62
+docs/ux-architecture.md
+  h_1d8a7f1e671f32 1-72
+docs/ux-readme.md
+  h_1d8a7f1e671f32 1-56
+docs/ux-spec.md
+  h_1d8a7f1e671f32 1-102
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "0dfd806c2ea9c83c4e0ebf2780449673ba8a6474",
+  "prompts": {},
+  "humans": {
+    "h_1d8a7f1e671f32": {
+      "author": "Zixsa <50504962+Kozphy@users.noreply.github.com>"
+    }
+  }
+}
